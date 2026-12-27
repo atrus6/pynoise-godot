@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bulpdb4t3qyij"
+path="res://.godot/imported/generator_compute.glsl-082e9476e0898837ece9b15d1915ac4a.res"
+
+[deps]
+
+source_file="res://addons/godot_nodes/compute/generator_compute.glsl"
+dest_files=["res://.godot/imported/generator_compute.glsl-082e9476e0898837ece9b15d1915ac4a.res"]
+
+[params]
+
